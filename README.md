@@ -12,3 +12,4 @@ What I publish here is the infrastructure playbook, not the trading edge:
 - **[agentic-pipeline-guards](https://github.com/johnfcarter/agentic-pipeline-guards)** — dead-man's switches, deploy verification, drift detection: the guardrails that let agent pipelines ship daily without silently failing
 
 Everything here came out of production. The scars are documented.
+
